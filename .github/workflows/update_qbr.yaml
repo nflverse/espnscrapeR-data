@@ -1,8 +1,8 @@
+# Started by guga31bb's crontab via workflow_dispatch, in New York time
+# (schedule: https://status.nflverse.com). GitHub's schedule started it hours
+# late, and both together would run every update twice.
 on:
   workflow_dispatch:
-  schedule:
-    # Every day at 9:17 UTC/5:17 ET in Jan, Feb, Sep-Dec
-    - cron: '17 9 * 1,2,9-12 *'
 
 name: Release-ESPN-QBR
 
